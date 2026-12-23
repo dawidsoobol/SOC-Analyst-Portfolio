@@ -32,13 +32,13 @@ Triage of `2026-09-30-SmartApeSG-ClickFix-pushes-CNCmachineRMS-RAT.pcap` in Wire
 ## Evidence
 
 ### 1. Endpoints (IPv4)
-![Endpoints IPv4](images/01-endpoints-ipv4.png)
+![Endpoints IPv4](01-endpoints-ipv4.png)
 
 ### 2. DNS Responses (`dns.flags.response == 1`)
-![DNS Responses](images/02-dns-responses.png)
+![DNS Responses](02-dns-responses.png)
 
 ### 3. C2 TCP Stream — ASCII (`tcp.stream eq 8`)
-![C2 TCP Stream ASCII](images/03-c2-stream-tcp-8-ascii.png)
+![C2 TCP Stream ASCII](03-c2-stream-tcp-8-ascii.png)
 
 ### 4. C2 TCP Stream — Handshake & Header (`tcp.stream eq 8`)
-![C2 TCP Stream Header](images/04-c2-stream-tcp-8-header.png)
+![C2 TCP Stream Header](04-c2-stream-tcp-8-header.png)
